@@ -1,0 +1,6 @@
+{
+  "name": "Klyvo — Knowledge, Logic, Yield, Visual, Open",
+  "description": "Agência digital de criação de sites, web apps, logotipos, gestão de redes sociais, tráfego pago e planeamento de conteúdos mensais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
