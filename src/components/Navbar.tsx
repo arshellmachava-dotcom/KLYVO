@@ -8,9 +8,9 @@ interface NavbarProps {
 
 const NAV_LINKS = [
   { href: '#pilares', label: 'K.L.Y.V.O.' },
+  { href: '#institucional', label: 'Identidade' },
   { href: '#servicos', label: 'Serviços' },
-  { href: '#projetos', label: 'Projetos' },
-  { href: '#orcamento', label: 'Orçamento' },
+  { href: '#precos', label: 'Preços' },
 ];
 
 export function Navbar({ onStartProject }: NavbarProps) {

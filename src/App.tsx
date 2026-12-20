@@ -3,17 +3,15 @@ import { Navbar } from './components/Navbar';
 import { HeroInteractiveLab } from './components/HeroInteractiveLab';
 import { InstitutionalIdentitySection } from './components/InstitutionalIdentitySection';
 import { CapabilitiesBento } from './components/CapabilitiesBento';
-import { CaseStudiesSection } from './components/CaseStudiesSection';
-import { ProcessSection } from './components/ProcessSection';
-import { ScopeEstimatorSection } from './components/ScopeEstimatorSection';
+import { PricingTableSection } from './components/PricingTableSection';
 import { Footer } from './components/Footer';
 import { AboutFounderModal } from './components/AboutFounderModal';
 
 export default function App() {
   const [founderModalOpen, setFounderModalOpen] = useState(false);
 
-  const scrollToEstimator = () => {
-    const el = document.getElementById('orcamento');
+  const scrollToPricing = () => {
+    const el = document.getElementById('precos');
     if (el) {
       el.scrollIntoView({ behavior: 'smooth' });
     }
@@ -21,14 +19,12 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-[#0A026E]">
-      <Navbar onStartProject={scrollToEstimator} />
+      <Navbar onStartProject={scrollToPricing} />
       <main className="flex-1">
         <HeroInteractiveLab onOpenAboutFounder={() => setFounderModalOpen(true)} />
         <InstitutionalIdentitySection />
         <CapabilitiesBento />
-        <CaseStudiesSection />
-        <ProcessSection />
-        <ScopeEstimatorSection />
+        <PricingTableSection />
       </main>
       <Footer />
       <AboutFounderModal

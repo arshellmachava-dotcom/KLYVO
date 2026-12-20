@@ -8,7 +8,7 @@ export function BrandLogo({ size = 'sm' }: BrandLogoProps) {
   const [hasError, setHasError] = useState(false);
 
   const dimensions =
-    size === 'md' ? 'h-12 w-[140px] rounded-xl' : 'h-10 w-[116px] rounded-lg';
+    size === 'md' ? 'h-12 w-[148px] rounded-xl' : 'h-11 w-[128px] rounded-lg';
 
   return (
     <span
@@ -20,7 +20,7 @@ export function BrandLogo({ size = 'sm' }: BrandLogoProps) {
           alt="Klyvo"
           referrerPolicy="no-referrer"
           onError={() => setHasError(true)}
-          className="h-full w-full object-cover object-center"
+          className="h-full w-full object-cover object-center scale-[0.88]"
         />
       ) : (
         <span className="font-display text-lg font-bold tracking-tight text-white px-3">
